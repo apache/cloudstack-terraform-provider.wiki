@@ -1,5 +1,4 @@
 Welcome to the cloudstack-terraform-provider wiki!
-CloudStack Terraform Provider
 =============================
 
 Requirements
