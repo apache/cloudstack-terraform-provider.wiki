@@ -17,9 +17,14 @@
 > > f. variable "serviceOfferingId"
 
 > > > Example:
+
+
 > > > variable "zoneId" {
+
 > > >   type = string
+
 > > >   default = "a9bc711a-6296-4412-a03a-e6d0ae6152bb"
+
 > > > }
 4. Inside the directory run the following commands
 > # terraform init      (This is to initialise the terraform provider which will download the version specified in terraform configuration file, in this case it is "0.4.0-RC1")
