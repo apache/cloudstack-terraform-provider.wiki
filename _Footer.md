@@ -4,7 +4,7 @@ terraform {
   required_providers {
     cloudstack = {
       source = "cloudstack/cloudstack"
-      version = "0.4.0"
+      version = "0.4.0-RC1"
     }
   }
 }
@@ -152,7 +152,6 @@ resource "cloudstack_egress_firewall" "default" {
     ports     = ["80", "443", "22", "21"]
   }
 }
-
 
 
 
