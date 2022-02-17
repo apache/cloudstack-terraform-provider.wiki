@@ -27,10 +27,10 @@
 
 > > > }
 4. Inside the directory run the following commands
-> > --- terraform init      (This is to initialise the terraform provider which will download the version specified in terraform configuration file, in this case it is "0.4.0-RC1")
+> > --- `terraform init`      (This is to initialise the terraform provider which will download the version specified in terraform configuration file, in this case it is "0.4.0-RC1")
 
-> > --- terraform apply   (This is to apply the configuration which deploys the resources as defined)
+> > --- `terraform apply`   (This is to apply the configuration which deploys the resources as defined)
 
-> > --- terraform destroy   (This is to destroy all the resources created above)
+> > --- `terraform destroy`   (This is to destroy all the resources created above)
 
 
