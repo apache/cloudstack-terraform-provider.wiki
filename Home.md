@@ -7,8 +7,8 @@ Requirements
 -	[Terraform](https://www.terraform.io/downloads.html) 1.0.x
 -	[Go](https://golang.org/doc/install) 1.20+ (only required for building the provider plugin)
 
-Installing and Using Provider from Github Release
--------------------------------------------------
+Local Install
+-------------
 
 User can install the CloudStack Terraform Provider using the [Github Releases](https://github.com/apache/cloudstack-terraform-provider/releases) with the installation steps below.
 
@@ -57,8 +57,8 @@ provider "cloudstack" {
 
 Note: this can be used when users are not able to install using the Terraform registry.
 
-Installing the Provider from Terrafrom registry
------------------------------------------------
+Installing from Terrafrom registry
+----------------------------------
 To install the CloudStack provider, copy and paste the below code into your Terraform configuration. Then, run terraform init.
 ```sh
 terraform {
@@ -74,6 +74,8 @@ provider "cloudstack" {
   # Configuration options
 }
 ```
+
+User hitting installation issue using registry can install using the local install method.
 
 Documentation
 -------------
