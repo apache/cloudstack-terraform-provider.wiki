@@ -7,8 +7,8 @@ Requirements
 -	[Terraform](https://www.terraform.io/downloads.html) 1.0.x
 -	[Go](https://golang.org/doc/install) 1.20+ (only required for building the provider plugin)
 
-Local Install
--------------
+Installing from Github Release
+------------------------------
 
 User can install the CloudStack Terraform Provider using the [Github Releases](https://github.com/apache/cloudstack-terraform-provider/releases) with the installation steps below.
 
