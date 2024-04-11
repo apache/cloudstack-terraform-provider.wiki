@@ -1,11 +1,11 @@
-Welcome to the cloudstack-terraform-provider wiki!
+CloudStack Terraform Provider
 =============================
 
 Requirements
 ------------
 
 -	[Terraform](https://www.terraform.io/downloads.html) 1.0.x
--	[Go](https://golang.org/doc/install) 1.16+ (to build the provider plugin)
+-	[Go](https://golang.org/doc/install) 1.20+ (only required for building the provider plugin)
 
 Installing and Using Provider from Github Release
 -------------------------------------------------
